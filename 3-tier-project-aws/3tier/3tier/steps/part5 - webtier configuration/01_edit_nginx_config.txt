@@ -1,3 +1,23 @@
-#edit application-code/nginx.conf (line58)
 
-#upload nginx.conf file and web-tier folder to s3
+# Verify the application load balancer created in Part 4
+
+Load Balancer Name : app-tier-lb
+Scheme             : Internal
+Listener           : HTTP 80
+Security Group     : internal-lb-sg
+Target Group       : app-tier-tg
+Target Port        : 4000
+
+# Copy the actual Internal ALB DNS name
+
+# Edit application-code/nginx.conf
+
+# Replace the internal ALB DNS placeholder(#edit application-code/nginx.conf (line58))
+# Configure the React frontend root directory
+
+# Upload the updated nginx.conf file to S3
+# Upload the web-tier folder to S3
+
+S3 Bucket: 3tier-app-sajan
+
+# Verify both objects exist before continuing
